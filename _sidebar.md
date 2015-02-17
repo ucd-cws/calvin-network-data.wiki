@@ -1,2 +1,2 @@
-*[[Home]]
-**[[Node]]
+[[Home]]
+  [[Node]]
