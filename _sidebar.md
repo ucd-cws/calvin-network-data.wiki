@@ -1,3 +1,4 @@
-*[[Home]]
+#Navigation
 
--[[Node]]
+* [[Home]]
+  * [[Node]]
