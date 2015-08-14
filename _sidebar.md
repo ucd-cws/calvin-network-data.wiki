@@ -1,4 +1,4 @@
 #Navigation
 
 * [[Home]]
-  * [[Node]]
+* [[Meetings]]
